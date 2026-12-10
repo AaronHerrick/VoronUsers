@@ -42,5 +42,8 @@ For Dragon, you do not need a new back piece, the stock dragon back is fine. Mou
 
 For Rapido you will need both front and back pieces. Mounts with M2.5 screws.
 
+## Model preview
 
+![AB-BN for Stock Afterburner (4020) model preview](./cad-preview.png)
 
+*CAD preview. Rendered from the published model files; not a print photograph.*
